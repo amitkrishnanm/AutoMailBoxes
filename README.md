@@ -3,7 +3,7 @@
 [![Paradox Mods](https://img.shields.io/badge/Paradox%20Mods-170450-blue.svg)](https://mods.paradoxplaza.com/mods/170450/Windows)
 [![Cities: Skylines II](https://img.shields.io/badge/Cities:%20Skylines%20II-Mod-orange.svg)](https://www.paradoxinteractive.com/games/cities-skylines-ii)
 [![Version](https://img.shields.io/badge/Version-1.0.0-green.svg)](https://mods.paradoxplaza.com/mods/170450/Windows)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE.md)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](LICENSE.md)
 
 **Auto Mail Boxes** automatically scans your city's Post Service road coverage and places roadside mailboxes wherever mail coverage is missing — keeping your neighborhoods covered automatically as your city expands, or on demand via an interactive toolbar panel.
 
@@ -63,4 +63,4 @@ All UI, Mod Settings, and status text is loaded from embedded JSON files under `
 
 ## License
 
-This project is open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See the [LICENSE.md](LICENSE.md) file for details.
+This project is **All Rights Reserved** (source-available for personal local builds and GitHub contributions only; no commercial use, redistribution, or patent grant). See [LICENSE.md](LICENSE.md) for details.
