@@ -4,10 +4,11 @@
 [![Cities: Skylines II](https://img.shields.io/badge/Cities:%20Skylines%20II-Mod-orange.svg)](https://www.paradoxinteractive.com/games/cities-skylines-ii)
 [![Version](https://img.shields.io/badge/Version-1.0.0-green.svg)](https://mods.paradoxplaza.com/mods/170450/Windows)
 [![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](LICENSE.md)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-kl09joker-yellow.svg)](https://buymeacoffee.com/kl09joker)
 
 **Auto Mail Boxes** automatically scans your city's Post Service road coverage and places roadside mailboxes wherever mail coverage is missing — keeping your neighborhoods covered automatically as your city expands, or on demand via an interactive toolbar panel.
 
-**[Available on Paradox Mods](https://mods.paradoxplaza.com/mods/170450/Windows)**
+**[Available on Paradox Mods](https://mods.paradoxplaza.com/mods/170450/Windows)** · **[Paradox Forum Discussion](https://forum.paradoxplaza.com/forum/threads/auto-mail-boxes.1952863/)** · **[Buy Me a Coffee](https://buymeacoffee.com/kl09joker)**
 
 ---
 
