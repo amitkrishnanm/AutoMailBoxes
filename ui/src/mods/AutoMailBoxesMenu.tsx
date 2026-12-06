@@ -28,23 +28,21 @@ export const AutoMailBoxesMenuButton: React.FC = () => {
     }
 
     return (
-        <div className={styles.container}>
-            <Tooltip tooltip={t("ToolbarTooltip", "Auto Mail Boxes — Coverage & Placement")}>
-                <Button
-                    variant="floating"
-                    src={mailboxIcon}
-                    selected={panelVisible}
-                    onSelect={() => trigger("autoMailBoxes", "togglePanel")}
-                    className={styles.toolbarButton}
-                >
-                    {plannedCount > 0 && (
-                        <span className={`${styles.badge} ${styles.badgeWarn}`}>
-                            {plannedCount > 99 ? "99+" : plannedCount}
-                        </span>
-                    )}
-                </Button>
-            </Tooltip>
-        </div>
+        <Tooltip tooltip={t("ToolbarTooltip", "Auto Mail Boxes — Coverage & Placement")}>
+            <Button
+                variant="floating"
+                src={mailboxIcon}
+                selected={panelVisible}
+                onSelect={() => trigger("autoMailBoxes", "togglePanel")}
+                className={styles.toolbarButton}
+            >
+                {plannedCount > 0 && (
+                    <span className={`${styles.badge} ${styles.badgeWarn}`}>
+                        {plannedCount > 99 ? "99+" : plannedCount}
+                    </span>
+                )}
+            </Button>
+        </Tooltip>
     );
 };
 
