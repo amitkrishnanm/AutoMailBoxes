@@ -373,7 +373,7 @@ export const MailPanel: React.FC<MailPanelProps> = ({ onClose }) => {
     const uncoveredCount = report.uncoveredCount ?? 0;
     const existingCount = report.existingMailboxCount ?? 0;
     const plannedCount = report.plannedCount ?? 0;
-    const modVersion = report.modVersion || "1.0.0";
+    const modVersion = report.modVersion || "1.0.1";
 
     const handleClearClick = () => {
         if (!confirmClear) {

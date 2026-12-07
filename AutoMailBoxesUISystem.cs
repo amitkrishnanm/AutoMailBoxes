@@ -268,7 +268,7 @@ namespace AutoMailBoxes
                 coveragePercent = r.CoveragePercent,
                 districtName = r.DistrictName ?? ModLocalization.Translate("AutoMailBoxes.District.AllCity", "All City"),
                 statusText = r.StatusText ?? string.Empty,
-                modVersion = Mod.setting?.ModVersion ?? "1.0.0"
+                modVersion = Mod.setting?.ModVersion ?? "1.0.1"
             };
             m_ReportJson?.Update(JsonConvert.SerializeObject(payload));
         }

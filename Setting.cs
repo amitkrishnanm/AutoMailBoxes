@@ -55,7 +55,7 @@ namespace AutoMailBoxes
         public string HowToUse => string.Empty;
 
         [SettingsUISection(kSection, kInfoGroup)]
-        public string ModVersion => "1.0.0";
+        public string ModVersion => "1.0.1";
 
         [SettingsUIHidden]
         public string SelectedMailboxPrefab { get; set; } = string.Empty;
